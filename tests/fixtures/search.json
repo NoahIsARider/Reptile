@@ -1,0 +1,20 @@
+{
+  "code": 0,
+  "data": {
+    "result": [
+      {"result_type": "video", "data": [
+        {
+          "bvid": "BV1M44y1m7q8",
+          "title": "<em class=\"keyword\">Bon Iver</em> 现场 &amp; 幕后",
+          "author": "搬运工",
+          "play": 12345,
+          "video_review": 67,
+          "pubdate": 1717147142,
+          "description": "说明文本",
+          "arcurl": "https://www.bilibili.com/video/BV1M44y1m7q8"
+        }
+      ]},
+      {"result_type": "media_bangumi", "data": []}
+    ]
+  }
+}
