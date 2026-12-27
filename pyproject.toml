@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reptile-spiders"
+version = "2.0.0"
+description = "A small, configurable crawler toolkit: bilibili comments/search/ranking/danmaku, Douban Top 250"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Noah Chou" }]
+dependencies = [
+  "requests>=2.31",
+  "beautifulsoup4>=4.12",
+]
+
+[project.optional-dependencies]
+mysql = ["pymysql>=1.1"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+reptile = "reptile.cli:main"
+
+[tool.setuptools]
+packages = ["reptile"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

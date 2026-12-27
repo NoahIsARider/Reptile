@@ -1,0 +1,22 @@
+# secrets
+.env
+*.pem
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+build/
+dist/
+
+# crawl output
+data/
+*.jsonl
+*.csv
+
+# os
+.DS_Store
+Thumbs.db
